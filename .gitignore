@@ -47,3 +47,5 @@ htmlcov/
 # Pinecone / model artifacts (optional)
 *.pkl
 *.bin
+# Data files (PDF book - not pushed to GitHub)
+data/
